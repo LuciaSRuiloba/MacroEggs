@@ -25,7 +25,7 @@ function closeWindowIfOpen(title) {
 // ------------------------------------------------------------------
 
 scripttitle="Cuantificacion semiautomatica de huevos y gotas lipídicas";
-version="0.6.";
+version="1.0.6.ES";
 versiondate="23/01/2026";
 description="<br>  Esta macro permite cuantificar el área, el diámetro máximo y la circularidad de los huevos presentes en todas las imágenes contenidas en la carpeta de origen.<br><br>"
 +"Los huevos pueden clasificarse manualmente en tres categorías: enteros, medios y rotos.  <br><br> "
