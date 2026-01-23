@@ -71,4 +71,4 @@ Find results in the generated Results__* folder.
 
 
 📜 License
-MIT License — free to use, modify, and share.
+GNU Affero General Public License v3.0
