@@ -34,7 +34,7 @@ description="<br>  This macro enables the quantification of egg area, maximum di
 
   
     showMessage("Optical Microscopy and Image Analysis Unit", "<html>" 
-    +"<h1><font size=6 color=LightBlue>EggQuant</h1>
+    +"<h1><font size=6 color=LightBlue>MacroEggs</h1>
     +"<h1><font size=3 color=black>ImageJ Script Macro: "+scripttitle+"</h1> "
     +"<h1><font size=3 color=black>Version: "+version+" ("+versiondate+")</h1>"
     +"<h1><font size=3 \b i>"+description+"</h1>"
