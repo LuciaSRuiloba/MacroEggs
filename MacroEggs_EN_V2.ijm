@@ -24,7 +24,7 @@ function closeWindowIfOpen(title) {
 // ------------------------------------------------------------------
 
 scripttitle="Semi-Automated Measurement of Egg Dimensions & Lipid Droplets";
-version="0.6.";
+version="1.0.6.";
 versiondate="23/01/2026";
 description="<br>  This macro enables the quantification of egg area, maximum diameter, and circularity for all images contained in the source folder.<br><br>"
 +"Eggs can be manually classified into three categories: whole, half, and broken.  <br><br> "
